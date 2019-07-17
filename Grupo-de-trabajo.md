@@ -17,7 +17,7 @@ Estudiante de Ingeniería de Sistemas con énfasis en el desarrollo y la constru
 * CSS3
 * Javascript
 
-### Laura Marcela Sánchez
+### [Laura Marcela Sánchez](https://github.com/Lamasape)
 
 ![](https://avatars0.githubusercontent.com/u/32495756?s=400&u=1581b8c6e40cc80cec8d7c3232cb639893693a03&v=4)
 
