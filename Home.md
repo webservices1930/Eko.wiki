@@ -1,1 +1,11 @@
-Welcome to the Eko wiki!
+# Eko - Planes de Turismo Ecológico 
+
+El desarrollo consistirá en una aplicación web cuyo objetivo es  que permita mediar transacciones de negocio entre proveedores de servicios de turismo ecológico y las personas interesadas en acceder a dichos servicios, utilizando tecnologías REST y SOAP. Esta web tendrá un Marketplace que debe permitir a los proveedores de servicios de turismo, administrar (crear, actualizar, desplegar, eliminar) y/o publicar un catálogo de ítems (servicios y/o contenidos) en distintos formatos (páginas, fotos, noticias, novedades, preguntas frecuentes, etc.) Será una aplicación web desarrollada en Angular, y Java. 
+
+## Funciones generales
+* Clientes. Son toda persona que accede a la plataforma en la búsqueda de información, ofertas de servicios de turismo 
+  ecológico publicados en el MP. Los clientes son usuarios registrados y por tanto conocidos por el sistema.
+* Proveedores de Servicios. Son personas u organizaciones registradas y autorizadas por el sistema para promover su oferta 
+  de servicios de turismo ecológico en el MP.
+
+### [Developers](https://github.com/webservices1930/Eko/wiki/Grupo-de-trabajo)
