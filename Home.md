@@ -1,6 +1,6 @@
 # Eko - Planes de Turismo Ecológico 
 
-El desarrollo consistirá en una aplicación web cuyo objetivo es  que permita mediar transacciones de negocio entre proveedores de servicios de turismo ecológico y las personas interesadas en acceder a dichos servicios, utilizando tecnologías REST y SOAP. Esta web tendrá un Marketplace que debe permitir a los proveedores de servicios de turismo, administrar (crear, actualizar, desplegar, eliminar) y/o publicar un catálogo de ítems (servicios y/o contenidos) en distintos formatos (páginas, fotos, noticias, novedades, preguntas frecuentes, etc.) Será una aplicación web desarrollada en Angular y Java. 
+El desarrollo consistirá en una aplicación web cuyo objetivo es permitir la interacción de transacciones de negocio entre proveedores de servicios de turismo ecológico y personas interesadas en acceder a dichos servicios, utilizando tecnologías REST y SOAP. Esta web tendrá un Marketplace que debe permitir a los proveedores de servicios de turismo, administrar (crear, actualizar, desplegar, eliminar) y/o publicar un catálogo de ítems (servicios y/o contenidos) en distintos formatos (páginas, fotos, noticias, novedades, preguntas frecuentes, etc.) Será una aplicación web desarrollada en Angular y Java. 
 
 ## Funciones generales
 * Clientes. Son toda persona que accede a la plataforma en la búsqueda de información, ofertas de servicios de turismo 
