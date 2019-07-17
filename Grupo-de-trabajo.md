@@ -16,3 +16,22 @@ Estudiante de Ingeniería de Sistemas con énfasis en el desarrollo y la constru
 * HTML5
 * CSS3
 * Javascript
+
+### Laura Marcela Sánchez
+
+![](https://avatars0.githubusercontent.com/u/32495756?s=400&u=1581b8c6e40cc80cec8d7c3232cb639893693a03&v=4)
+
+Estudiante de Ingeniería del Software por la Universidad de Oviedo (Oviedo-España) formo parte de la Delegación de Estudiantes de la Escuela de Ingeniería  Informática en Oviedo, miembro activo de RITSI (Reunión de Estudiantes de Ingeniería Técnica y Superior en Informática), miembro de la Junta de Escuela de la Escuela Ingeniería Informática y de la comisión de calidad de la Universidad de Oviedo. 
+
+#### Skills
+
+* C#
+* Java
+* SQL
+* Oracle Data Base
+* Neo4J
+* Angular
+* XML
+* HTML5
+* CSS3
+* Javascript
