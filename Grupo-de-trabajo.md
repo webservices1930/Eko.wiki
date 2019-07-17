@@ -35,3 +35,7 @@ Estudiante de Ingeniería del Software por la Universidad de Oviedo (Oviedo-Espa
 * HTML5
 * CSS3
 * Javascript
+
+### Michael Steven Rincon Tellez
+
+
