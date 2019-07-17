@@ -38,6 +38,7 @@ Estudiante de Ingeniería del Software por la Universidad de Oviedo (Oviedo-Espa
 
 ### Michael Steven Rincon Tellez
 
+![](https://avatars2.githubusercontent.com/u/21990738?s=400&v=4)
 
 Estudiante de Ingeniería de sistemas de la Pontificia Universidad Javeriana. Me enfoco en el desarrollo de paginas y aplicaciones web en lenguajes de programación como HTML, PHP y Javascript. Ademas del desarrollo de software, soy profesor de futbol para niños en formación en el deporte.
 
