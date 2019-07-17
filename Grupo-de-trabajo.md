@@ -55,3 +55,23 @@ Estudiante de Ingeniería de sistemas de la Pontificia Universidad Javeriana. Me
 
 
 
+### [Nicolás Suárez Jiménez] (https://github.com/nicolas-suarez-97)
+
+![](https://avatars0.githubusercontent.com/u/29757271?s=40&u=220f70c455a903cc7cc8c552090f81e600c431c1&v=4)
+
+Estudiante de Ingeniería de sistemas de la Pontificia Universidad Javeriana con énfasis en sistemas de información y construcción de software. Apasionado por el emprendimiento en base tecnológica, el desarrollo de aplicaciones web y móvil, el deporte y la música.
+
+#### Skills
+
+* C
+* C++
+* Java
+* SQL
+* Angular
+* Ionic
+* Android
+* HTML5
+* CSS3
+* Javascript
+* PHP
+
