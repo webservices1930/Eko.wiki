@@ -9,3 +9,6 @@ El desarrollo consistirá en una aplicación web cuyo objetivo es permitir la in
   de servicios de turismo ecológico en el MP.
 
 ### [Developers](https://github.com/webservices1930/Eko/wiki/Grupo-de-trabajo)
+## Diagramas
+* [En este enlace](https://drive.google.com/file/d/1QJKj_ajDaFMzcZTgev6scdQnLAP7tdrt/view?usp=sharing) se encuentra el diagrama de Casos de Uso
+* [En este enlace](https://drive.google.com/file/d/1egCWCHP8QZ5342j6IKa_3WCq5t_RTqyf/view?usp=sharing) se encuentra el diagrama de Clases
