@@ -13,3 +13,4 @@ El desarrollo consistirá en una aplicación web cuyo objetivo es permitir la in
 * [En este enlace](https://drive.google.com/file/d/1QJKj_ajDaFMzcZTgev6scdQnLAP7tdrt/view?usp=sharing) se encuentra el diagrama de Casos de Uso
 * [En este enlace](https://drive.google.com/file/d/1egCWCHP8QZ5342j6IKa_3WCq5t_RTqyf/view?usp=sharing) se encuentra el diagrama de Clases
 * [En este enlace](https://drive.google.com/file/d/1cuHF3rBAqqemdo0SzC3HHdl2ruo321ai/view?usp=sharing) se encuentra el diagrama de Componentes
+* [En este enlace](https://drive.google.com/file/d/1BrUIQFgabMAQMX_xH7xKaXMs9JSNIaZx/view?usp=sharing) se encuentra el diagrama de Despliegue
