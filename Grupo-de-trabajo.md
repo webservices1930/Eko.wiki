@@ -76,3 +76,23 @@ Estudiante de Ingeniería de sistemas de la Pontificia Universidad Javeriana con
 * Javascript
 * PHP
 
+### Jairo Alberto Combita Reyes
+
+![Jairo](https://user-images.githubusercontent.com/36902427/61603601-cadef700-ac03-11e9-9fe3-61e07064f7e7.jpg)
+
+Estudiante de Ingenieria de Sistemas de la Pontificia Universidad Javeriana que se encuentra cursando ultimos semestres de la carrera con enfasis en construcción de software y sistemas de información y gestión.
+
+#### Skills
+
+* C
+* C++
+* Java
+* Vue
+* Laravel
+* Android
+* HTML5
+* CSS3
+* Javascript
+* PHP
+
+
