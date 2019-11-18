@@ -14,3 +14,9 @@ El desarrollo consistirá en una aplicación web cuyo objetivo es permitir la in
 * [En este enlace](https://drive.google.com/file/d/1egCWCHP8QZ5342j6IKa_3WCq5t_RTqyf/view?usp=sharing) se encuentra el diagrama de Clases
 * [En este enlace](https://drive.google.com/file/d/1cuHF3rBAqqemdo0SzC3HHdl2ruo321ai/view?usp=sharing) se encuentra el diagrama de Componentes ([Contrato](https://docs.google.com/document/d/1zw-ry9y1dfJTd5TIvXbq9DqKzb4XglkfqY90xvwiRDU/edit?usp=sharing))
 * [En este enlace](https://drive.google.com/file/d/1BrUIQFgabMAQMX_xH7xKaXMs9JSNIaZx/view?usp=sharing) se encuentra el diagrama de Despliegue
+
+##Árbol de recursos
+
+* [Árbol de recursos](https://drive.google.com/file/d/1wQHB8Rf0Xde6uhLmk8bspc7wZpLrgCUs/view?usp=sharing) 
+
+* [Métodos EKO](https://drive.google.com/file/d/1FiAb-0JIeklYUO22kRYp0cfLTasa60UY/view?usp=sharing) 
